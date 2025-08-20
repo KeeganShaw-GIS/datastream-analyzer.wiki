@@ -4,7 +4,7 @@ Create a simple web page that loads downloaded data from Datastream (CSV) calcul
 - Web App
 - Open CSV from Datastream
 - Parse data into a standardized format
-- Select Monitoring locations
+- Select Monitoring Locations via MonitoringLocationId
 - Display Summary Statistics of Data of monitoring locations
 
 ## Considerations
