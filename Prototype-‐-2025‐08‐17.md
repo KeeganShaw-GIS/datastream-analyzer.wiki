@@ -15,6 +15,10 @@ Create a simple web page that loads downloaded data from Datastream (CSV) perfor
 - Hosting. use something that supports Sveltekit with low code (Vercel) at least for a prototype. 
 - Use latest Svelte (5)
 
+## Out of scope but fun:
+- A map! it's all spatial data
+- Persist Data (DB)
+
 ## Design
 <img width="889" height="562" alt="Datastream Viewer drawio" src="https://github.com/user-attachments/assets/ab843378-064d-4854-a21c-8331cbdcdc58" />
 
