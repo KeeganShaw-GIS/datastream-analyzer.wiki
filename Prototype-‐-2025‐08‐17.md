@@ -1,4 +1,4 @@
-Create a simple web page that loads downloaded data from Datastream (CSV) performs a simple statistic of the dat and displays. 
+Create a simple web page that loads downloaded data from Datastream (CSV) calculates and displays simple statistics. 
 
 ## Requirements
 - Web App
